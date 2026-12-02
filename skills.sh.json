@@ -8,7 +8,8 @@
 			"skills": [
 				"create-rule",
 				"deterministify",
-				"create-doc"
+				"create-doc",
+				"setup-agent-harness-txesk"
 			]
 		},
 		{
