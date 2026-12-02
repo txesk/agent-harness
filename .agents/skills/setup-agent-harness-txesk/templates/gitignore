@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+
+# Agent tool folders must stay tracked
+!.claude
+!.cursor
+!.github
+!.junie
+!.opencode

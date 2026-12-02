@@ -17,6 +17,7 @@
 		"./.agents/skills/create-rule",
 		"./.agents/skills/create-doc",
 		"./.agents/skills/deterministify",
+		"./.agents/skills/setup-agent-harness-txesk",
 		"./.agents/skills/create-plan",
 		"./.agents/skills/create-plan-subagents",
 		"./.agents/skills/create-plan-github",
